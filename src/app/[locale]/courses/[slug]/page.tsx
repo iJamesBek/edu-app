@@ -211,45 +211,6 @@ export default async function CoursePage({ params }: PageProps<"/[locale]/course
           </div>
         </section>
 
-        {/* ---------- Curriculum ---------- */}
-        <section aria-labelledby="program-title" className="bg-chalk py-16 text-ink sm:py-24">
-          <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[1fr_1.6fr]">
-            <div className="lg:sticky lg:top-28 lg:self-start">
-              <Reveal>
-                <h2 id="program-title" className="font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
-                  {t("program")}
-                </h2>
-                <p className="mt-4 text-lg text-ink/65">
-                  {tc("months", { count: course.durationMonths })} · {t("topicsCount", { count: course.sections.reduce((n, s) => n + s.topics.length, 0) })}
-                </p>
-              </Reveal>
-            </div>
-            <Reveal delay={0.1}>
-              <Accordion
-                tone="light"
-                numbered
-                defaultOpen={["0"]}
-                toggleAll={{ expand: t("expandAll"), collapse: t("collapseAll") }}
-                items={course.sections.map((sec, i) => ({
-                  id: String(i),
-                  kicker: t("sectionLabel", { n: i + 1 }),
-                  title: sec.title,
-                  meta: t("topicsCount", { count: sec.topics.length }),
-                  content: (
-                    <ul className="flex flex-wrap gap-2">
-                      {sec.topics.map((topic) => (
-                        <li key={topic} className="rounded-full bg-ink/6 px-3.5 py-1.5 text-sm font-medium">
-                          {topic}
-                        </li>
-                      ))}
-                    </ul>
-                  ),
-                }))}
-              />
-            </Reveal>
-          </div>
-        </section>
-
         {/* ---------- Tools + outcomes ---------- */}
         <section aria-labelledby="tools-title" className="overflow-hidden py-16 sm:py-24">
           <div className="mx-auto max-w-7xl px-4 sm:px-6">
