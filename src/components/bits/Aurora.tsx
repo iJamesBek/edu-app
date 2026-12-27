@@ -142,6 +142,12 @@ export default function Aurora(props: AuroraProps) {
     const ctn = ctnDom.current;
     if (!ctn) return;
 
+    // edu: ogl's Renderer throws "Cannot set properties of null" when WebGL is
+    // unavailable (GPU-less/old devices, blocklisted GPUs, headless). Device tier
+    // does not guarantee a WebGL context, so probe first and bail cleanly.
+    const probe = document.createElement("canvas");
+    if (!(probe.getContext("webgl2") || probe.getContext("webgl"))) return;
+
     // edu: cap pixel ratio and skip MSAA; the aurora is soft, so nobody sees the difference
     const renderer = new Renderer({
       alpha: true,

@@ -28,7 +28,7 @@ export async function Footer() {
           {branch && (
             <Link href="/contact" className="mt-3 block max-w-xs leading-snug text-chalk/65 hover:text-chalk">
               {branch.address}
-              <span className="mt-1 block text-sm text-chalk/45">{branch.hours}</span>
+              <span className="mt-1 block text-sm text-chalk/55">{branch.hours}</span>
             </Link>
           )}
         </div>
@@ -50,9 +50,12 @@ export async function Footer() {
           </ul>
         </div>
       </div>
-      <p className="mx-auto mt-12 max-w-7xl px-4 text-sm text-chalk/45 sm:px-6">
-        © {year} IT Shaharcha. {t("rights")}
-      </p>
+      <div className="mx-auto mt-12 flex max-w-7xl flex-wrap items-center gap-x-5 gap-y-2 px-4 text-sm text-chalk/55 sm:px-6">
+        <p>© {year} IT Shaharcha. {t("rights")}</p>
+        <Link href="/privacy" className="transition-colors hover:text-chalk">
+          {t("privacy")}
+        </Link>
+      </div>
     </footer>
   );
 }

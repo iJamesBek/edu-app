@@ -132,7 +132,8 @@
     "contact": "Contact",
     "follow": "Follow us",
     "rights": "All rights reserved.",
-    "address": "Address"
+    "address": "Address",
+    "privacy": "Privacy Policy"
   },
   "CoursesPage": {
     "title": "Courses",
@@ -271,7 +272,8 @@
       "school": "School student",
       "unemployed": "Not officially employed",
       "other": "Other"
-    }
+    },
+    "privacyLink": "Privacy Policy"
   },
   "DirectionsShort": {
     "programming": "Programming",
@@ -385,5 +387,63 @@
     "copied": "Copied",
     "sectionTitle": "Easy to find",
     "sectionLead": "In the center of Toshloq district. Call a taxi or open the route on the map."
+  },
+  "Privacy": {
+    "metaTitle": "Privacy Policy",
+    "metaDescription": "IT Shaharcha privacy policy: what personal data we collect, why, and your rights.",
+    "title": "Privacy Policy",
+    "updated": "Last updated: December 2026",
+    "intro": "This policy explains how the personal data you submit through the IT Shaharcha (Toshloq) website is collected, used and protected.",
+    "sections": [
+      {
+        "h": "Who controls the data",
+        "p": [
+          "IT Shaharcha, Toshloq branch — a unit of the Digitalization Development Center under the Ministry of Digital Technologies of the Republic of Uzbekistan (Resolution PQ-178, 15.05.2024). Contact: +998 70 010 76 76."
+        ]
+      },
+      {
+        "h": "What we collect",
+        "p": [
+          "Only the data you enter in the application (consultation) form: name, phone number and your status (school student / not officially employed / other).",
+          "The site never asks for payment, passwords or document numbers."
+        ]
+      },
+      {
+        "h": "Why we use it",
+        "p": [
+          "The data is used only to contact you and inform you about courses and free-study eligibility. It is not used for anything else."
+        ]
+      },
+      {
+        "h": "Who we share it with",
+        "p": [
+          "We never sell your data to third parties or pass it on for advertising. It is visible only to center staff to contact you."
+        ]
+      },
+      {
+        "h": "How long we keep it",
+        "p": [
+          "The data is kept only for as long as needed for contact and admission, then deleted."
+        ]
+      },
+      {
+        "h": "Cookies and tracking",
+        "p": [
+          "The site uses no advertising cookies or external analytics that track you."
+        ]
+      },
+      {
+        "h": "Your rights",
+        "p": [
+          "You may request to view, correct or delete your data at any time — call +998 70 010 76 76. Legal basis: the Law of the Republic of Uzbekistan ‘On Personal Data’."
+        ]
+      },
+      {
+        "h": "Changes",
+        "p": [
+          "If the policy is updated, it will be posted on this page with a new date."
+        ]
+      }
+    ]
   }
 }

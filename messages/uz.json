@@ -132,7 +132,8 @@
     "contact": "Aloqa",
     "follow": "Bizni kuzating",
     "rights": "Barcha huquqlar himoyalangan.",
-    "address": "Manzil"
+    "address": "Manzil",
+    "privacy": "Maxfiylik siyosati"
   },
   "CoursesPage": {
     "title": "Kurslar",
@@ -271,7 +272,8 @@
       "school": "Maktab o‘quvchisiman",
       "unemployed": "Rasman ishlamayman",
       "other": "Boshqa"
-    }
+    },
+    "privacyLink": "Maxfiylik siyosati"
   },
   "DirectionsShort": {
     "programming": "Dasturlash",
@@ -385,5 +387,63 @@
     "copied": "Nusxalandi",
     "sectionTitle": "Bizni topish oson",
     "sectionLead": "Toshloq tumani markazida. Taksi chaqiring yoki yo‘lni xaritada oching."
+  },
+  "Privacy": {
+    "metaTitle": "Maxfiylik siyosati",
+    "metaDescription": "IT Shaharcha maxfiylik siyosati: qanday shaxsiy ma'lumotlarni to'playmiz, nega va huquqlaringiz.",
+    "title": "Maxfiylik siyosati",
+    "updated": "Oxirgi yangilanish: 2026-yil dekabr",
+    "intro": "Bu siyosat IT Shaharcha (Toshloq) sayti orqali qoldirgan shaxsiy ma'lumotlaringiz qanday yig'ilishi, ishlatilishi va himoya qilinishini tushuntiradi.",
+    "sections": [
+      {
+        "h": "Kim ma'lumotni nazorat qiladi",
+        "p": [
+          "IT Shaharcha Toshloq filiali — O'zbekiston Respublikasi Raqamli texnologiyalar vazirligi huzuridagi Raqamlashtirishni rivojlantirish markazining bo'linmasi (PQ-178, 15.05.2024). Aloqa: +998 70 010 76 76."
+        ]
+      },
+      {
+        "h": "Qanday ma'lumot yig'amiz",
+        "p": [
+          "Faqat ariza (konsultatsiya) formasida o'zingiz kiritgan ma'lumot: ism, telefon raqami va o'quv holatingiz (maktab o'quvchisi / rasman ishlamayman / boshqa).",
+          "Sayt pul to'lovi, parol yoki hujjat raqamini so'ramaydi."
+        ]
+      },
+      {
+        "h": "Nega ishlatamiz",
+        "p": [
+          "Ma'lumot faqat siz bilan bog'lanib, kurslar va bepul o'qish imkoniyati haqida xabar berish uchun ishlatiladi. Boshqa maqsadda ishlatilmaydi."
+        ]
+      },
+      {
+        "h": "Kim bilan bo'lishamiz",
+        "p": [
+          "Ma'lumotingizni uchinchi shaxslarga sotmaymiz va reklama uchun bermaymiz. U faqat markaz xodimlariga, siz bilan bog'lanish uchun ko'rinadi."
+        ]
+      },
+      {
+        "h": "Qancha saqlaymiz",
+        "p": [
+          "Ma'lumot faqat bog'lanish va qabul jarayoni uchun zarur muddat davomida saqlanadi, so'ng o'chiriladi."
+        ]
+      },
+      {
+        "h": "Cookie va kuzatuv",
+        "p": [
+          "Sayt sizni kuzatadigan reklama cookie'lari yoki tashqi analitika ishlatmaydi."
+        ]
+      },
+      {
+        "h": "Huquqlaringiz",
+        "p": [
+          "Istalgan vaqtda ma'lumotingizni ko'rish, to'g'rilash yoki o'chirishni so'rashingiz mumkin — +998 70 010 76 76 raqamiga murojaat qiling. Asos: O'zbekiston Respublikasining «Shaxsga doir ma'lumotlar to'g'risida»gi qonuni."
+        ]
+      },
+      {
+        "h": "O'zgarishlar",
+        "p": [
+          "Siyosat yangilansa, shu sahifada yangilangan sana bilan e'lon qilinadi."
+        ]
+      }
+    ]
   }
 }

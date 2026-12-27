@@ -32,7 +32,14 @@ export function Avatar({ name, className = "", textClassName = "text-5xl" }: { n
         background: `radial-gradient(circle at 30% 25%, ${a}, transparent 60%), radial-gradient(circle at 75% 80%, ${b}, transparent 55%), #121a45`,
       }}
     >
-      <span className={`font-display font-extrabold text-ink/80 mix-blend-multiply ${textClassName}`}>{initials(name)}</span>
+      {/* edu: light initials with a soft shadow read on every seeded tint and the dark base;
+          the old dark `text-ink/80 mix-blend-multiply` fell to ~2:1 on mid-purple gradients. */}
+      <span
+        className={`font-display font-extrabold text-chalk ${textClassName}`}
+        style={{ textShadow: "0 1px 6px rgba(10,15,44,0.55)" }}
+      >
+        {initials(name)}
+      </span>
     </div>
   );
 }

@@ -87,7 +87,11 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
   };
 
   return (
-    <html lang={locale as Locale} className={`${display.variable} ${body.variable}`}>
+    <html
+      lang={locale as Locale}
+      data-scroll-behavior="smooth"
+      className={`${display.variable} ${body.variable}`}
+    >
       <body className="min-h-dvh overflow-x-clip">
         <a href="#main" className="skip-link">
           {t("skip")}

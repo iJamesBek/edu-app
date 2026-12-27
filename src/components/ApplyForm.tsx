@@ -3,6 +3,7 @@
 import * as m from "framer-motion/m";
 import { useLocale, useTranslations } from "next-intl";
 import { useActionState, useId, useState } from "react";
+import { Link } from "@/i18n/navigation";
 import { submitApplication, type ApplyState } from "@/lib/actions";
 import type { Branch } from "@/lib/types";
 
@@ -215,7 +216,12 @@ export function ApplyForm({ courses, branches, defaultCourseId }: ApplyFormProps
               )}
               {pending ? t("submitting") : t("submit")}
             </button>
-            <p className="text-center text-xs text-chalk/45">{t("privacy")}</p>
+            <p className="text-center text-xs text-chalk/60">
+              {t("privacy")}{" "}
+              <Link href="/privacy" className="underline decoration-chalk/40 hover:text-chalk">
+                {t("privacyLink")}
+              </Link>
+            </p>
           </m.form>
         )}
     </div>
